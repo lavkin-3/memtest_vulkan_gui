@@ -1,0 +1,23 @@
+# --- memtest_vulkan binaries: NEVER commit / bundle ---
+memtest_vulkan*.exe
+memtest_vulkan*.zip
+memtest_vulkan*.tar.xz
+memtest_vulkan*.log
+*.download
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+npm-debug.log*
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# OS / editors
+Thumbs.db
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
