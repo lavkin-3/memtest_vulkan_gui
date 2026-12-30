@@ -56,3 +56,6 @@ npm.cmd run tauri -- build    # релизный .exe и NSIS-установщи
 Готовые файлы после сборки:
 - `src-tauri/target/release/memtest-vulkan-gui.exe`
 - `src-tauri/target/release/bundle/nsis/Memtest Vulkan GUI_0.1.0_x64-setup.exe`
+
+## Лицензия и дисклеймер
+Этот проект — **неофициальная** GUI-оболочка, не связанная с автором `GpuZelenograd`. Код оболочки распространяется под лицензией [MIT](LICENSE). Оригинальная утилита `memtest_vulkan` (автор [GpuZelenograd](https://github.com/GpuZelenograd/memtest_vulkan)) распространяется под лицензией zlib и не входит в данный репозиторий.
